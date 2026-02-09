@@ -1279,6 +1279,7 @@ audio {
 	text-shadow: 2px 2px 2px #FFF;
 	display: none;
 	font-weight: bold;
+	text-align: center;
 }
 
 .btn-primary {
@@ -1303,8 +1304,131 @@ audio {
 
 
     /*controlling tablet width*/
-    /*@media only screen and (max-width: 720px){
+    @media only screen and (max-width: 720px){
     	.container {
     		-webkit-transform: scale(0.9);
+    		-moz-transform: scale(0.9);
+    		-o-transform: scale(0.9);
+    		-ms-transform: scale(0.9);
+    		transform: scale(0.9);
     	}
-    }*/
+    	
+    	.balloons {
+    		width: 80px;
+    		height: 146px;
+    		background-size: 80px 146px;
+    	}
+    	
+    	.balloons h2 {
+    		font-size: 35px;
+    	}
+    	
+    	.message p {
+    		font-size: 20px;
+    		text-align: center;
+    	}
+    	
+    	.btn-primary {
+    		padding: 8px;
+    		font-size: 12px;
+    		margin: 2px;
+    	}
+    	
+    	.navbar-fixed-bottom {
+    		padding: 5px 0;
+    	}
+    	
+    	.bannar {
+    		max-width: 90%;
+    	}
+    	
+    	.cake {
+    		-webkit-transform: scale(0.8);
+    		-moz-transform: scale(0.8);
+    		-o-transform: scale(0.8);
+    		-ms-transform: scale(0.8);
+    		transform: scale(0.8);
+    	}
+    }
+    
+    @media only screen and (max-width: 480px){
+    	.container {
+    		-webkit-transform: scale(0.8);
+    		-moz-transform: scale(0.8);
+    		-o-transform: scale(0.8);
+    		-ms-transform: scale(0.8);
+    		transform: scale(0.8);
+    	}
+    	
+    	.balloons {
+    		width: 60px;
+    		height: 110px;
+    		background-size: 60px 110px;
+    	}
+    	
+    	.balloons h2 {
+    		font-size: 25px;
+    	}
+    	
+    	.message p {
+    		font-size: 16px;
+    		padding: 0 10px;
+    		text-align: center;
+    	}
+    	
+    	.btn-primary {
+    		padding: 6px 8px;
+    		font-size: 10px;
+    		margin: 2px 1px;
+    	}
+    	
+    	.navbar-fixed-bottom .col-md-6 {
+    		width: 100%;
+    	}
+    	
+    	.bannar {
+    		max-width: 85%;
+    	}
+    	
+    	.cake {
+    		-webkit-transform: scale(0.6);
+    		-moz-transform: scale(0.6);
+    		-o-transform: scale(0.6);
+    		-ms-transform: scale(0.6);
+    		transform: scale(0.6);
+    	}
+    	
+    	.bulb {
+    		width: 35px;
+    		height: 35px;
+    		background-size: 35px 35px;
+    	}
+    	
+    	.bulb-holder {
+    		height: 50px;
+    	}
+    }
+    
+    @media only screen and (max-width: 360px){
+    	.message p {
+    		font-size: 14px;
+    		text-align: center;
+    	}
+    	
+    	.btn-primary {
+    		padding: 5px 6px;
+    		font-size: 9px;
+    	}
+    	
+    	.balloons h2 {
+    		font-size: 20px;
+    	}
+    	
+    	.cake {
+    		-webkit-transform: scale(0.5);
+    		-moz-transform: scale(0.5);
+    		-o-transform: scale(0.5);
+    		-ms-transform: scale(0.5);
+    		transform: scale(0.5);
+    	}
+    }

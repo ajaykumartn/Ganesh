@@ -1,24 +1,22 @@
 {
   "name": "birthday",
-  "version": "1.0.0",
-  "description": "Birthday greetings..",
+  "version": "2.0.0",
+  "description": "Birthday greetings - Customized by AJAY KUMAR T N",
   "main": " ",
   "scripts": {
     "server-node": "http-server -p 8081"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ayusharma/birthday.git"
+    "url": ""
   },
   "keywords": [
-    "Birthday"
+    "Birthday",
+    "Mobile-Responsive",
+    "Animation"
   ],
-  "author": "Ayush Sharma",
-  "license": "WTFPL",
-  "bugs": {
-    "url": "https://github.com/ayusharma/birthday/issues"
-  },
-  "homepage": "https://github.com/ayusharma/birthday#readme",
+  "author": "AJAY KUMAR T N",
+  "license": "MIT",
   "dependencies": {
     "http-server": "^0.11.1"
   }

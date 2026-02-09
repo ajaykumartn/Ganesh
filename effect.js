@@ -1,3 +1,9 @@
+/*
+ * Birthday Animation Script
+ * Customized and Enhanced by: AJAY KUMAR T N
+ * Features: Mobile responsiveness, dynamic positioning, touch optimization
+ */
+
 $(window).load(function(){
 	$('.loading').fadeOut('fast');
 	$('.container').fadeIn('fast');
@@ -15,6 +21,14 @@ $('document').ready(function(){
 			$('#b66').animate({top:240, left: vw+150},500);
 			$('#b77').animate({top:240, left: vw+250},500);
 		});
+
+	// Mobile detection and adjustments
+	var isMobile = /iPhone|iPad|iPod|Android|webOS|BlackBerry|Windows Phone/i.test(navigator.userAgent);
+	
+	if(isMobile) {
+		// Adjust balloon positions for mobile
+		$('.balloons').css('font-size', '0.8em');
+	}
 
 	$('#turn_on').click(function(){
 		$('#bulb_yellow').addClass('bulb-glow-yellow');
@@ -150,13 +164,17 @@ $('document').ready(function(){
 		$('#b5').attr('id','b55')
 		$('#b6').attr('id','b66')
 		$('#b7').attr('id','b77')
-		$('#b11').animate({top:240, left: vw-350},500);
-		$('#b22').animate({top:240, left: vw-250},500);
-		$('#b33').animate({top:240, left: vw-150},500);
-		$('#b44').animate({top:240, left: vw-50},500);
-		$('#b55').animate({top:240, left: vw+50},500);
-		$('#b66').animate({top:240, left: vw+150},500);
-		$('#b77').animate({top:240, left: vw+250},500);
+		
+		// Adjust positions based on screen width
+		var spacing = $(window).width() < 768 ? 60 : 100;
+		$('#b11').animate({top:240, left: vw-3*spacing},500);
+		$('#b22').animate({top:240, left: vw-2*spacing},500);
+		$('#b33').animate({top:240, left: vw-spacing},500);
+		$('#b44').animate({top:240, left: vw},500);
+		$('#b55').animate({top:240, left: vw+spacing},500);
+		$('#b66').animate({top:240, left: vw+2*spacing},500);
+		$('#b77').animate({top:240, left: vw+3*spacing},500);
+		
 		$('.balloons').css('opacity','0.9');
 		$('.balloons h2').fadeIn(3000);
 		$(this).fadeOut('slow').delay(3000).promise().done(function(){

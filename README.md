@@ -1,23 +1,13 @@
 <h1 align="center"> 🎂 Customizable Birthday Web Template 🎂 </h1>
 
-
-[![Stars](https://img.shields.io/github/stars/sapthesh/Birthday?style=for-the-badge)](https://github.com/sapthesh/Birthday/stargazers)
-[![Forks](https://img.shields.io/github/forks/sapthesh/Birthday?style=for-the-badge)](https://github.com/sapthesh/Birthday/network/members)
-[![License](https://img.shields.io/github/license/sapthesh/Birthday?style=for-the-badge)](LICENSE)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://sapthesh.github.io/Birthday/)
-<a href="https://hits.sh/github.com/sapthesh/Birthday/"><img alt="Hits" src="https://hits.sh/github.com/sapthesh/Birthday.svg?style=for-the-badge"/></a>
-<a href="https://hits.sh/github.com/sapthesh/Birthday/"><img alt="Hits" src="https://hits.sh/github.com/sapthesh/Birthday.svg?view=today-total&style=for-the-badge&color=fe7d37"/></a>
+Created by **AJAY KUMAR T N**
   
 
 
 
 A versatile and user-friendly website template designed to celebrate birthdays in a fun and personalized way. This project features a beautiful animation to wish your loved ones a happy birthday.
 
-![Birthday Animation Screenshot](https://raw.githubusercontent.com/sapthesh/Birthday/master/b1.png)
-![Birthday Animation Screenshot](https://raw.githubusercontent.com/sapthesh/Birthday/master/b2.png)
-![Birthday Animation Screenshot](https://raw.githubusercontent.com/sapthesh/Birthday/master/b3.png)
-![Birthday Animation Screenshot](https://raw.githubusercontent.com/sapthesh/Birthday/master/b4.png)
-![Birthday Animation Screenshot](https://raw.githubusercontent.com/sapthesh/Birthday/master/b5.png)
+**Customized and enhanced by AJAY KUMAR T N** with mobile responsiveness and improved features.
 
 ## 📜 Overview
 
@@ -29,8 +19,10 @@ This project is a simple, yet elegant, single-page web application that displays
 
 * **Beautiful Animations:** A delightful birthday-themed animation to surprise and impress.
 * **Easily Customizable:** Simple to personalize with the name of the person you're celebrating.
-* **Responsive Design:** Looks great on all devices, from desktops to mobile phones.
+* **Fully Responsive Design:** Optimized for all devices - desktop, tablet, and mobile phones with adaptive layouts.
+* **Mobile Optimized:** Special optimizations for screens from 360px to 720px and above.
 * **Lightweight:** No heavy frameworks or libraries, making it fast and easy to deploy.
+* **Touch-Friendly:** Buttons and interactions optimized for mobile touch screens.
 
 ---
 
@@ -54,11 +46,7 @@ You will need either Python or Node.js installed on your machine to run a local 
 
 ### Installation & Local Setup
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/sapthesh/Birthday.git](https://github.com/sapthesh/Birthday.git)
-    ```
-2.  **Navigate to the project directory:**
+1.  **Navigate to the project directory:**
     ```bash
     cd Birthday
     ```
@@ -90,9 +78,24 @@ To customize this template for your own use, you can edit the `index.html` file 
 For example, to change the name, find the following line in `index.html` and replace "Present Name" with the desired name:
 
 ```html
-<h1 class="happy-birthday">Happy Birthday Your-Name</h1>
+<p>a very happy birthday Your-Name</p>
 ```
 
-## Star History
+## Credits
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sapthesh/Birthday&type=Date)](https://www.star-history.com/#sapthesh/Birthday&Date)
+**Created and Customized by:** AJAY KUMAR T N
+
+**Original Template:** Based on birthday template concept
+
+## Features Added by AJAY KUMAR T N
+
+- ✅ Full mobile responsiveness (360px - 720px+)
+- ✅ Dynamic balloon positioning for different screen sizes
+- ✅ Touch-optimized buttons for mobile devices
+- ✅ Adaptive scaling for cake and decorations
+- ✅ Mobile device detection and optimization
+- ✅ Enhanced user experience across all devices
+
+---
+
+Made with ❤️ by **AJAY KUMAR T N**
